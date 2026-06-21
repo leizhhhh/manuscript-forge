@@ -1,0 +1,33 @@
+id: "figure01"
+label: "fig:figure01"
+caption_source: "main.tex"
+caption: "TODO: Replace with a concise manuscript caption."
+data_sources:
+  - "example_source"
+script:
+  language: "python"
+  path: "scripts/figure01.py"
+latex:
+  kind: "figure"
+  placement: "t"
+  width: "\\linewidth"
+  snippet_path: "generated/latex/figure01.tex"
+plot:
+  source: "example_source"
+  type: "line"
+  x: null
+  y: null
+  group: null
+  title: null
+  xlabel: null
+  ylabel: null
+  width_inches: 3.4
+  height_inches: 2.4
+  grid: true
+outputs:
+  manuscript_pdf: "figures/figure01.pdf"
+audit:
+  require_vector_pdf: true
+  require_caption: true
+  require_first_reference_before_float: true
+  check_axis_labels: true

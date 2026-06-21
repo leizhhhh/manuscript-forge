@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manuscript Forge"
+  short_description: "Journal-ready manuscript workflow"
+  default_prompt: "Use $manuscript-forge to configure data sources, generate figures and LaTeX snippets, cache journal requirements, and audit manuscript assets."

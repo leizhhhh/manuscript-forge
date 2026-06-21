@@ -1,0 +1,23 @@
+project:
+  name: "my-paper"
+  manuscript: "main.tex"
+  bibliography: "sample.bib"
+  figures_dir: "figures"
+  scripts_dir: "scripts"
+  generated_dir: "generated"
+journal:
+  name: null
+  requirements_source_url: null
+  requirements_checked_at: null
+  requirements_cache_dir: null
+  requirements_metadata: null
+  requirements_text: null
+  requirements_checklist_seed: null
+data:
+  manifest: "paper_data_manifest.yaml"
+figures:
+  specs_dir: "figure_specs"
+audit:
+  require_booktabs: true
+  require_existing_figure_files: true
+  require_first_reference_before_float: true

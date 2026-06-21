@@ -1,0 +1,18 @@
+journal:
+  name: null
+  requirements_source_url: null
+  requirements_checked_at: null
+  requirements_cache_dir: "generated/journal_requirements"
+  requirements_metadata: null
+  requirements_text: null
+  requirements_checklist_seed: null
+notes:
+  - "Fetch current official author instructions before relying on this cache."
+  - "Review extracted text manually before turning it into manuscript rules."
+checklist:
+  manuscript_template: null
+  figure_file_formats: []
+  figure_resolution: null
+  table_style: null
+  reference_style: null
+  submission_fields: []

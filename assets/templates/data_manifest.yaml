@@ -1,0 +1,15 @@
+version: 1
+project: "my-paper"
+data_sources:
+  - id: "example_source"
+    mode: "user-imported"
+    source:
+      path: "%PAPER_DATA_ROOT%/example.csv"
+      format: "csv"
+      description: "Example source; replace with a real project data source."
+    columns: {}
+    usage:
+      figures: []
+    visibility:
+      publishable: false
+      contains_sensitive_data: false
